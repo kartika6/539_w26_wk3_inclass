@@ -1,0 +1,29 @@
+h1{
+    color: blue;
+    background-color: yellow;
+    font-size: xx-large;
+    font-family: DM Sans, sans-serif;
+    font-weight: bold;
+}
+/* h1{
+    color: purple;
+    background-color: grey;
+} */
+h2{
+    color: blue;
+    font-size: x-large;
+    font-family: DM Sans, sans-serif;
+    font-weight: medium;
+}
+h3{
+    color: blue;
+    font-size: large;
+    font-family: DM Sans, sans-serif;
+    font-weight: medium;
+}
+p{
+    color: black;
+    font-size: medium;
+    font-family: DM Sans, sans-serif;
+    font-weight: regular;
+}
